@@ -1,2 +1,2 @@
-Welcome to the Mitarbeiter wiki!  
+Welcome to the Mitarbeiter wiki!
 Lukas stinkt.
